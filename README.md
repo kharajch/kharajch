@@ -1,10 +1,10 @@
 # 💫 About Me
 <p align="left">
   <img src="https://img.shields.io/badge/Status-Open%20To%20Work-green?style=for-the-badge" alt="Status" />
-  <img src="https://img.shields.io/badge/Specialization-AI%20%26%20Full%20Stack-blueviolet?style=for-the-badge" alt="Specialization" />
+  <img src="https://img.shields.io/badge/Specialization-AI%2FML%20%26%20Data%20Science-blueviolet?style=for-the-badge" alt="Specialization" />
 </p>
 
-Hi there! I'm **Kharaj Chakraborty**, a **Computer Science** student at APC Roy Government College. 
+Hi there! I'm **Kharaj Chakraborty**, a **B.Sc. Computer Science** student at APC Roy Government College specializing in **AI/ML & Data Science**, **Deep Learning**, **Computer Vision**, **GenAI Applications**, and **RAG Pipelines**.
 
 I love exploring the depths of Computer Science & Artificial Intelligence.
 
@@ -44,8 +44,20 @@ I love exploring the depths of Computer Science & Artificial Intelligence.
 
 - 🎓 **B.Sc. in Computer Science** - APC Roy Government College (2025 - Present)
   - Focus: Computational theory, software design, and language fundamentals.
-- 🏫 **Pre-College Schooling** - Mathabhanga High School (2017 - 2025)
+- 🏫 **Higher Secondary (12th Grade)** - Mathabhanga High School (2024 - 2025)
   - Focus: Science & Mathematics.
+- 🏫 **Secondary (10th Grade)** - Mathabhanga High School (2022 - 2023)
+
+---
+
+## 🚀 Featured Projects
+
+- **PsychiatryXDashboard** — Real-time clinical dashboard for mental health professionals with offline-first RxDB + MongoDB sync, Gemini 3.5 Flash, GSAP, Three.js, Framer Motion, Next.js, and TypeScript.
+- **[IdeaXCoder](https://kharajch-ideaxcoder.vercel.app/)** — Agentic AI coding interface turning abstract ideas into specs and visual screens (Next.js, LangChain, Stitch, Antigravity).
+- **[ChatX](https://kharajch-chatx.vercel.app/)** — AI chatbot combining local Ollama and cloud LLMs (Next.js, LangChain).
+- **[WebXResearch](https://kharajch-webxresearch.vercel.app/)** — Research assistant that fetches link content, summarizes it, and opens an AI Q&A chat (Next.js, LangChain).
+- **[Portfolio 2.0 (Current)](https://kharajch.vercel.app/)** — Personal developer & AI/ML portfolio built with Next.js & React, featuring a 3-theme switcher (`dark`, `light`, `cyber-red`), interactive project modals, and paginated credentials.
+- **[Portfolio 1.0 (Legacy)](https://kharajch-legacy.vercel.app/)** — Earlier Next.js/React portfolio using CSS, JavaScript, EmailJS, and AnimistaCSS.
 
 ---
 
@@ -61,7 +73,7 @@ A showcase of my continuous learning and verified expertise in modern technology
 ## 🛠️ My Technical Stack
 
 ### 💻 Programming Languages
-[![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)](https://en.cppreference.com/w/c) [![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.oracle.com/java/) [![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)](https://www.python.org/)
+[![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)](https://en.cppreference.com/w/c) [![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white)](https://en.cppreference.com/w/cpp) [![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.oracle.com/java/) [![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)](https://www.python.org/)
 
 ### 🎨 Frontend Development & Design
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML) [![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS) [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/) [![Google Stitch](https://img.shields.io/badge/Google_Stitch-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://stitch.withgoogle.com/)
@@ -87,9 +99,9 @@ A showcase of my continuous learning and verified expertise in modern technology
 ### 🤖 AI Assistants & Local Tools
 [![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)](https://chat.openai.com/) [![Copilot](https://img.shields.io/badge/Copilot-0078D7?style=for-the-badge&logo=microsoftcopilot&logoColor=white)](https://github.com/features/copilot) [![Gemini](https://img.shields.io/badge/Gemini-8E75FF?style=for-the-badge&logo=googlegemini&logoColor=white)](https://gemini.google.com/) [![Grok](https://img.shields.io/badge/Grok-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.ai/) [![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white)](https://www.deepseek.com/) [![Perplexity](https://img.shields.io/badge/Perplexity-262626?style=for-the-badge&logo=perplexity&logoColor=white)](https://www.perplexity.ai/) [![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://claude.ai/) [![Kimi](https://img.shields.io/badge/Kimi-3B3B3B?style=for-the-badge&logo=kimi&logoColor=white)](https://kimi.moonshot.cn/) [![Qwen](https://img.shields.io/badge/Qwen-6151CE?style=for-the-badge&logo=qwen&logoColor=white)](https://chat.qwenlm.ai/) [![Nemotron](https://img.shields.io/badge/Nemotron-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://build.nvidia.com/nvidia/nemotron-4-340b-instruct) [![Gemma](https://img.shields.io/badge/Gemma-8E75FF?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/gemma)
 
-[![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)](https://ollama.com/) [![LM Studio](https://img.shields.io/badge/LM%20Studio-6C47FF?style=for-the-badge&logo=lmstudio&logoColor=white)](https://lmstudio.ai/) [![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)](https://n8n.io/) [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/) [![Openclaw](https://img.shields.io/badge/Openclaw-FF6B35?style=for-the-badge&logo=robot&logoColor=white)](https://openclaw.ai/)
+[![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)](https://ollama.com/) [![LM Studio](https://img.shields.io/badge/LM%20Studio-6C47FF?style=for-the-badge&logo=lmstudio&logoColor=white)](https://lmstudio.ai/) [![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)](https://n8n.io/) [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/) [![Openclaw](https://img.shields.io/badge/Openclaw-FF6B35?style=for-the-badge&logo=robot&logoColor=white)](https://openclaw.ai/) [![llama.cpp](https://img.shields.io/badge/llama.cpp-000000?style=for-the-badge&logo=cplusplus&logoColor=white)](https://github.com/ggml-org/llama.cpp) [![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white)](https://www.anaconda.com/)
 
 ### 🪄 Agentic Development Tools
-[![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/overview) [![OpenAI Codex](https://img.shields.io/badge/OpenAI%20Codex-74aa9c?style=for-the-badge&logo=openai&logoColor=white)](https://openai.com/blog/openai-codex/) [![Gemini Code Assist](https://img.shields.io/badge/Gemini%20Code%20Assist-8E75FF?style=for-the-badge&logo=googlegemini&logoColor=white)](https://cloud.google.com/gemini/docs/codeassist) [![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/features/copilot) [![Antigravity CLI](https://img.shields.io/badge/Antigravity_CLI-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://antigravity.google/)
+[![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/overview) [![OpenAI Codex](https://img.shields.io/badge/OpenAI%20Codex-74aa9c?style=for-the-badge&logo=openai&logoColor=white)](https://openai.com/blog/openai-codex/) [![Gemini Code Assist](https://img.shields.io/badge/Gemini%20Code%20Assist-8E75FF?style=for-the-badge&logo=googlegemini&logoColor=white)](https://cloud.google.com/gemini/docs/codeassist) [![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/features/copilot) [![Antigravity CLI](https://img.shields.io/badge/Antigravity_CLI-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://antigravity.google/) [![Opencode](https://img.shields.io/badge/Opencode-181717?style=for-the-badge&logo=terminal&logoColor=white)](https://opencode.ai/) [![Deepseek Harness](https://img.shields.io/badge/Deepseek%20Harness-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white)](https://www.deepseek.com/) [![Qwen Coder](https://img.shields.io/badge/Qwen%20Coder-6151CE?style=for-the-badge&logo=qwen&logoColor=white)](https://chat.qwenlm.ai/)
 
 ---
